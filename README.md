@@ -1,2 +1,20 @@
-# tachyonbuilt-demo
-Synthetic construction delivery and change-order workflow
+# TachyonBuilt — construction change control
+
+Evaluate synthetic change orders against a budget and route approvals.
+
+## Portfolio context
+
+This independent demonstration uses synthetic data. It illustrates solution design, business requirements and delivery controls. It is not a production deployment.
+
+## Run
+
+Requires Python 3.9 or later. No external dependencies.
+
+```bash
+python3 app.py
+python3 -m unittest discover -s .
+```
+
+## Review notes
+
+Read `app.py` for the decision logic and `test_app.py` for acceptance examples. Extend the workflow with authenticated integrations, audit storage and stakeholder review before considering production use.
